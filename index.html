@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Precor Gym Quetta</title>
+    <meta name="description" content="A modern gym website for memberships, classes, trainers, and trial bookings.">
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="site-header" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Precor Gym Quetta home">
+        <span class="brand-mark">PG</span>
+        <span>Precor Gym Quetta</span>
+      </a>
+      <nav class="nav-links" aria-label="Site sections">
+        <a href="#classes">Classes</a>
+        <a href="#plans">Plans</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#contact">Join</a>
+      </nav>
+      <a class="nav-cta" href="#contact">Book trial</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+      <a href="#classes">Classes</a>
+      <a href="#plans">Plans</a>
+      <a href="#trainers">Trainers</a>
+      <a href="#contact">Book trial</a>
+    </nav>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">Open 5am-11pm · Strength · Conditioning · Coaching</p>
+          <h1>Train hard. Move better. Feel unstoppable.</h1>
+          <p class="hero-text">A high-energy fitness club with smart programming, expert coaches, and space for every level of athlete.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#contact">Start free trial</a>
+            <a class="button secondary" href="#classes">View classes</a>
+          </div>
+        </div>
+        <div class="hero-stats" aria-label="Gym highlights">
+          <div>
+            <strong>42</strong>
+            <span>weekly classes</span>
+          </div>
+          <div>
+            <strong>12</strong>
+            <span>certified coaches</span>
+          </div>
+          <div>
+            <strong>4.9</strong>
+            <span>member rating</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro">
+        <div>
+          <p class="eyebrow">Built for consistency</p>
+          <h2>Everything you need for focused training.</h2>
+        </div>
+        <p>From heavy lifting and recovery zones to coach-led conditioning, Precor Gym Quetta keeps the workout simple to start and deep enough to grow with you.</p>
+      </section>
+
+      <section class="features" aria-label="Gym amenities">
+        <article>
+          <span>01</span>
+          <h3>Strength floor</h3>
+          <p>Racks, platforms, dumbbells, cables, sleds, and open turf for serious full-body work.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Coach-led classes</h3>
+          <p>Small-group sessions that blend technique, intensity, and steady progression.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Recovery space</h3>
+          <p>Mobility tools, stretching areas, and guided cooldown blocks built into programming.</p>
+        </article>
+      </section>
+
+      <section class="image-band" aria-label="Training area photo">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1600&q=80" alt="A modern gym strength training area with weights and racks">
+      </section>
+
+      <section class="section" id="classes">
+        <div class="section-heading">
+          <p class="eyebrow">Weekly programming</p>
+          <h2>Classes that meet your energy.</h2>
+        </div>
+        <div class="class-grid">
+          <article class="class-card">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=80" alt="Group fitness class doing floor exercises">
+            <div>
+              <h3>Pulse HIIT</h3>
+              <p>Fast intervals, simple movements, and a sweat-heavy finish.</p>
+              <span>Mon · Wed · Fri</span>
+            </div>
+          </article>
+          <article class="class-card">
+            <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=900&q=80" alt="Athlete lifting a barbell in a gym">
+            <div>
+              <h3>Barbell Build</h3>
+              <p>Technique-focused strength cycles for squats, presses, and pulls.</p>
+              <span>Tue · Thu · Sat</span>
+            </div>
+          </article>
+          <article class="class-card">
+            <img src="https://images.unsplash.com/photo-1552196563-55cd4e45efb3?auto=format&fit=crop&w=900&q=80" alt="People stretching in a yoga and mobility class">
+            <div>
+              <h3>Mobility Reset</h3>
+              <p>Guided flexibility, breath work, and joint-friendly recovery.</p>
+              <span>Daily</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section plans" id="plans">
+        <div class="section-heading">
+          <p class="eyebrow">Memberships</p>
+          <h2>Pick the pace that fits.</h2>
+        </div>
+        <div class="plan-grid">
+          <article class="plan">
+            <h3>Starter</h3>
+            <p class="price">Rs 1500<span>/mo</span></p>
+            <ul>
+              <li>Gym floor access</li>
+              <li>2 classes per month</li>
+              <li>Progress check-in</li>
+            </ul>
+            <a class="button secondary" href="#contact">Choose Starter</a>
+          </article>
+          <article class="plan featured">
+            <p class="tag">Most popular</p>
+            <h3>Performance</h3>
+            <p class="price">Rs 2500<span>/mo</span></p>
+            <ul>
+              <li>Unlimited gym access</li>
+              <li>Unlimited group classes</li>
+              <li>Monthly body metrics</li>
+            </ul>
+            <a class="button primary" href="#contact">Choose Performance</a>
+          </article>
+          <article class="plan">
+            <h3>Coach+</h3>
+            <p class="price">Rs 5,000<span>/mo</span></p>
+            <ul>
+              <li>Everything in Performance</li>
+              <li>4 personal sessions</li>
+              <li>Nutrition guidance</li>
+            </ul>
+            <a class="button secondary" href="#contact">Choose Coach+</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section trainers" id="trainers">
+        <div class="section-heading">
+          <p class="eyebrow">Coaching team</p>
+          <h2>People who know how to push and pace.</h2>
+        </div>
+        <div class="trainer-grid">
+          <article>
+            <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=700&q=80" alt="Female personal trainer standing in a gym">
+            <h3>Maya Chen</h3>
+            <p>Strength foundations</p>
+          </article>
+          <article>
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=700&q=80" alt="Male personal trainer coaching in a gym">
+            <h3>Andre Miles</h3>
+            <p>Conditioning and boxing</p>
+          </article>
+          <article>
+            <img src="https://images.unsplash.com/photo-1609899464726-209befaac5bc?auto=format&fit=crop&w=700&q=80" alt="Trainer stretching before a workout">
+            <h3>Sofia Patel</h3>
+            <p>Mobility and recovery</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="contact-copy">
+          <p class="eyebrow">Try it this week</p>
+          <h2>Your first session is on us.</h2>
+          <p>Tell us how you like to train and we’ll match you with a class, coach, or open-gym tour.</p>
+          <div class="contact-details">
+            <span>Brewery Road, Isa Nagri, BMC, Quetta</span>
+            <span>staromer07@gmail.com</span>
+            <span>03158203479</span>
+          </div>
+        </div>
+        <form class="lead-form">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name">
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com">
+          </label>
+          <label>
+            Goal
+            <select name="goal">
+              <option>Build strength</option>
+              <option>Improve conditioning</option>
+              <option>Lose weight</option>
+              <option>Move better</option>
+            </select>
+          </label>
+          <button class="button primary" type="submit">Request trial</button>
+          <p class="form-note" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Precor Gym Quetta</p>
+      <div>
+        <a href="#plans">Memberships</a>
+        <a href="#classes">Schedule</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
